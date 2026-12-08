@@ -1,0 +1,6 @@
+on: push
+jobs:
+  t:
+    runs-on: macos-15
+    steps:
+      - run: xcodebuild -version
